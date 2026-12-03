@@ -1,5 +1,4 @@
-# TechForward robots.txt — place at the domain root; replace https://YOUR-DOMAIN with the live domain.
 User-agent: *
 Allow: /
 
-Sitemap: https://YOUR-DOMAIN/sitemap.xml
+Sitemap: https://jt648252-bot.github.io/techforward/sitemap.xml
