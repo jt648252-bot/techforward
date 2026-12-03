@@ -1112,6 +1112,13 @@ thead th{vertical-align:top;text-align:center;text-align-last:center}
   th{text-align:center;text-align-last:center;vertical-align:top}
   td{text-align:left;text-align-last:left;vertical-align:top}
 }
+/* ---- close-on-click for the Articles dropdown: after a link in the panel
+   is chosen, the panel must stay hidden even though the pointer is still
+   hovering the menu and the clicked link still holds focus — both would
+   otherwise keep it visible via the :hover / :focus-within rules above.
+   JS adds .suppress on click and clears it when the pointer leaves the
+   menu or the Articles button is used again. ---- */
+.dropWrap.suppress .dropPanel{display:none!important;opacity:0!important;visibility:hidden!important;pointer-events:none!important}
 </style>
 </head>
 <body>
@@ -1717,12 +1724,21 @@ function applyRoute(h){
   else if(p==="contact"){showPage("contact");setTitle("Contact | TechForward");window.scrollTo({top:0,left:0,behavior:"instant"})}
   else{showPage("notfound");setTitle("Page not found | TechForward");window.scrollTo({top:0,left:0,behavior:"instant"})}
 }
-$("dropBtn").onclick=function(e){e.stopPropagation();var w=$("dropWrap");var open=w.classList.toggle("open");this.setAttribute("aria-expanded",open?"true":"false")};
+$("dropBtn").onclick=function(e){e.stopPropagation();var w=$("dropWrap");w.classList.remove("suppress");var open=w.classList.toggle("open");this.setAttribute("aria-expanded",open?"true":"false")};
 document.addEventListener("click",function(e){var w=$("dropWrap");if(w&&!w.contains(e.target)){w.classList.remove("open");$("dropBtn").setAttribute("aria-expanded","false")}});
 document.addEventListener("keydown",function(e){if(e.key==="Escape")closeMenus()});
 $("menuBtn").onclick=function(){var n=$("mainNav");var open=n.classList.toggle("open");this.setAttribute("aria-expanded",open?"true":"false");this.setAttribute("aria-label",open?"Close menu":"Open menu");this.innerHTML=open?"&#10005; Close":"&#9776; Menu";document.body.classList.toggle("menu-open",open);var mo=$("menuOverlay");if(mo)mo.hidden=!open;if(open){var w=$("dropWrap");if(w){w.classList.remove("open");$("dropBtn").setAttribute("aria-expanded","false")}}};
 $("menuOverlay").onclick=function(){closeMenus()};
 $("menuCloseBtn").onclick=function(){closeMenus()};
+/* Clicking an article (or category) link inside the Articles dropdown closes
+   the dropdown — and the mobile menu — immediately as the article opens.
+   closeMenus() alone is not enough on desktop: the panel is also shown by
+   :hover / :focus-within CSS and the pointer/focus are still on the menu
+   after the click, so .suppress forces it hidden until the pointer leaves
+   the menu; the Articles button clears it when deliberately reopened. */
+function suppressDrop(){var w=$("dropWrap");if(w)w.classList.add("suppress");var ae=document.activeElement;if(ae&&ae.blur)ae.blur()}
+$("dropPanel").addEventListener("click",function(e){var t=e.target;var a=t&&t.closest?t.closest("a"):null;if(!a)return;closeMenus();suppressDrop()});
+(function(){var w=$("dropWrap");if(!w)return;w.addEventListener("mouseleave",function(){w.classList.remove("suppress")});$("dropBtn").addEventListener("focus",function(){w.classList.remove("suppress")})})();
 $("menuSearch").addEventListener("submit",function(e){e.preventDefault();goSearch($("menuSearchInput").value);closeMenus()});
 function goSearch(q){$("searchInput").value=q;if(currentRoute==="#/articles"){renderGrid()}else{navigate("#/articles")}}
 $("topSearch").addEventListener("submit",function(e){e.preventDefault();goSearch($("topSearchInput").value);closeMenus()});
