@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Technical SEO Checklist for Bloggers (Complete Guide) | TechForward</title>
+<meta name="description" content="Use this technical SEO checklist for bloggers to fix crawling, speed, mobile, schema and duplicate content issues and keep every post indexable and fast."/>
+<meta name="robots" content="index, follow"/>
+<meta name="author" content="TechForward Editorial Team"/>
+<link rel="canonical" href="https://YOUR-DOMAIN/assets/articles/technical-seo-checklist-for-bloggers.html"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="TechForward"/>
+<meta property="og:title" content="Technical SEO Checklist for Bloggers (Complete Guide) | TechForward"/>
+<meta property="og:description" content="Use this technical SEO checklist for bloggers to fix crawling, speed, mobile, schema and duplicate content issues and keep every post indexable and fast."/>
+<meta property="og:image" content="../covers/technical-seo-checklist-for-bloggers.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Technical SEO Checklist for Bloggers (Complete Guide)", "description": "Use this technical SEO checklist for bloggers to fix crawling, speed, mobile, schema and duplicate content issues and keep every post indexable and fast.", "image": "../covers/technical-seo-checklist-for-bloggers.jpg", "datePublished": "2026-11-11", "dateModified": "2026-11-11", "author": {"@type": "Organization", "name": "TechForward Editorial Team"}, "publisher": {"@type": "Organization", "name": "TechForward"}, "articleSection": "Coding & Web", "wordCount": 5993, "inLanguage": "en"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How often should I run a technical SEO audit on my blog?", "acceptedAnswer": {"@type": "Answer", "text": "A light monthly audit — the 45-minute routine in this guide — suits most blogs. Run a deeper review after any theme change, platform migration, or major plugin swap. New blogs should check indexation weekly for the first two months, when crawling problems are common and cheap to fix."}}, {"@type": "Question", "name": "What is the difference between crawling and indexing?", "acceptedAnswer": {"@type": "Answer", "text": "Crawling is Google visiting and downloading your page. Indexing is Google analysing that page and storing it in the database that search results come from. A page can be crawled but not indexed — Google visited, judged it duplicate, thin, or low-priority, and left it out. Only indexed pages can appear in search results, which is why this checklist starts with indexation."}}, {"@type": "Question", "name": "Does technical SEO guarantee higher rankings?", "acceptedAnswer": {"@type": "Answer", "text": "No — be suspicious of anyone who says otherwise. Technical SEO removes obstacles so pages can be found, understood, and displayed well. Rankings depend heavily on content quality, relevance, and authority. Technical health is eligibility, not victory: it gives good content its fair chance but cannot rescue weak content."}}, {"@type": "Question", "name": "Which Core Web Vital matters most for a typical blog?", "acceptedAnswer": {"@type": "Answer", "text": "For most blogs, LCP — because the largest element is usually the featured image or headline, and image weight is the most common blogger-controlled problem. Fix image sizing and compression first (item 16), keep the hero image out of lazy loading (item 35), and LCP typically improves more than from any other single change. After that, address CLS, which usually comes from images and embeds loading without reserved dimensions."}}, {"@type": "Question", "name": "Should I noindex my tag and category pages?", "acceptedAnswer": {"@type": "Answer", "text": "Categories: almost always keep them indexed — they are genuine hub pages that collect related posts and can rank for broad topics. Tags: it depends on your discipline. If tags are few, meaningful, and each collects several posts, they can stay. If you have hundreds of one-post tags, noindexing tag archives is usually the cleaner choice. Whatever you decide, decide once, apply it consistently, and confirm your sitemap matches the decision."}}, {"@type": "Question", "name": "I found \"Duplicate, Google chose different canonical than user\" — what do I do?", "acceptedAnswer": {"@type": "Answer", "text": "Google is saying two or more of your pages look substantially the same, and it picked a different representative than you did. First, check whether the pages genuinely are near-duplicates: if so, merge them and redirect. If they are truly different, strengthen what distinguishes them — unique content, titles, and internal links pointing to each with descriptive anchors — and make sure your sitemap lists your preferred version. Do not just resubmit; fix the underlying similarity."}}, {"@type": "Question", "name": "Can I do technical SEO without hiring a developer?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every item here is achievable through platform settings, one good SEO plugin, theme options, and Google's free tools. You may want developer help for a migration, a heavily customised theme, or persistent server-level speed problems — but routine technical health is within a blogger's own control."}}]}]}</script>
+<style>
+:root{--bg:#FAF7F1;--surface:#fff;--ink:#14202E;--muted:#5B6B7A;--line:#E2DCCF;--teal:#0B6B5A;--amber:#C47A12}
+@media (prefers-color-scheme: dark){:root{--bg:#10161D;--surface:#18222D;--ink:#EDF1F4;--muted:#9DB0BF;--line:#2B3B4B;--teal:#3EC9AE;--amber:#E8A838}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Libre Franklin",system-ui,sans-serif;line-height:1.55}
+a{color:var(--teal)}header{border-bottom:1px solid var(--line)}header .in,main,footer .in{max-width:760px;margin:0 auto;padding:0 18px}
+header .in{display:flex;gap:16px;align-items:center;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.logo{font-weight:900;font-size:22px;color:var(--ink);text-decoration:none}.logo span{color:var(--teal)}
+nav{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap}nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:14px}
+main{padding-top:24px;padding-bottom:60px}h1{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(28px,4.5vw,42px);line-height:1.12}
+h2{font-family:"Source Serif 4",Georgia,serif;margin-top:34px}h3{font-family:"Source Serif 4",Georgia,serif}
+p,li{font-size:17.5px;line-height:1.7}.chip{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--surface);border:1px solid var(--line);color:var(--teal);padding:5px 9px;border-radius:999px}
+.byline{font-size:14px;color:var(--muted)}.hero{width:100%;border-radius:14px;border:1px solid var(--line);margin:8px 0 10px}
+.authorBox{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-top:30px;font-size:15px}
+table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;font-size:15px}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);font-size:14px}footer a{margin-right:14px}
+.pn{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}.pn a{border:1.5px solid var(--line);border-radius:999px;padding:10px 16px;text-decoration:none;font-weight:700;background:var(--surface);color:var(--ink)}
+</style>
+
+<style>
+/* launch rebuild: contents sidebar + cookie consent */
+#tocSide{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:18px 0}
+#tocSide h2{font-family:"Libre Franklin",system-ui,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 10px;color:var(--muted)}
+#tocSide ol{margin:0;padding-left:20px}
+#tocSide li{font-size:14.5px;line-height:1.45;margin:0 0 7px}
+#tocSide a{color:var(--ink);text-decoration:none}
+#tocSide a:hover{color:var(--teal)}
+#tocSide a.act{color:var(--teal);font-weight:700}
+@media(min-width:1150px){
+ main{max-width:1120px;display:grid;grid-template-columns:258px minmax(0,1fr);column-gap:30px}
+ main>*{grid-column:2;min-width:0}
+ #tocSide{grid-column:1;grid-row:1 / span 200;position:sticky;top:18px;align-self:start;max-height:calc(100vh - 36px);overflow:auto;margin:0}
+}
+.consentBar{position:fixed;left:12px;right:12px;bottom:12px;z-index:90;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:14px 16px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;max-width:880px;margin:0 auto}
+.consentBar p{margin:0;font-size:14px;flex:1;min-width:240px;line-height:1.5}
+.consentBar button{background:var(--teal);color:#fff;border:0;border-radius:999px;padding:10px 22px;font-weight:700;cursor:pointer;min-height:44px;font:inherit}
+</style>
+</head>
+<body>
+<header><div class="in"><a class="logo" href="../../">Tech<span>Forward</span></a>
+<nav><a href="../../index.html#/articles">Articles</a><a href="../../index.html#/ai-tools">AI Tools</a><a href="../../index.html#/about">About</a><a href="../../index.html#/contact">Contact</a></nav></div></header>
+<main>
+<p><a href="../../index.html#/articles">&#8592; All articles</a></p>
+<span class="chip">Coding & Web</span>
+<h1>Technical SEO Checklist for Bloggers (Complete Guide)</h1>
+<p class="byline">By <strong>TechForward Editorial Team</strong> &#183; Published 11 November 2026 &#183; Updated 11 November 2026 &#183; ~30 min read</p>
+<img class="hero" src="../covers/technical-seo-checklist-for-bloggers.jpg" alt="Technical SEO Checklist for Bloggers (Complete Guide) — TechForward guide cover art">
+<aside id="tocSide" aria-label="Contents"><h2>Contents</h2><ol><li><a href="#key-takeaways">Key Takeaways</a></li><li><a href="#what-technical-seo-is-and-is-not">What Technical SEO Is (and Is Not)</a></li><li><a href="#part-1-crawling-and-indexation">Part 1: Crawling and Indexation</a></li><li><a href="#part-2-site-structure-and-internal-linking">Part 2: Site Structure and Internal Linking</a></li><li><a href="#part-3-page-speed-and-core-web-vitals">Part 3: Page Speed and Core Web Vitals</a></li><li><a href="#part-4-mobile-usability-and-https">Part 4: Mobile Usability and HTTPS</a></li><li><a href="#part-5-structured-data">Part 5: Structured Data</a></li><li><a href="#part-6-canonicals-and-duplicate-content">Part 6: Canonicals and Duplicate Content</a></li><li><a href="#part-7-image-seo">Part 7: Image SEO</a></li><li><a href="#the-complete-checklist-table">The Complete Checklist Table</a></li><li><a href="#your-monthly-technical-seo-audit-routine">Your Monthly Technical SEO Audit Routine</a></li><li><a href="#common-technical-seo-mistakes-bloggers-make">Common Technical SEO Mistakes Bloggers Make</a></li><li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li><li><a href="#sources-and-verification">Sources and Verification</a></li><li><a href="#final-thoughts">Final Thoughts</a></li></ol></aside>
+<p>You can write the best article on the internet and still get almost no search traffic if Google cannot crawl it, index it, or load it properly. That is exactly what this <strong>technical seo checklist</strong> is for. It walks you through every technical check a blogger actually needs — crawling, indexation, site structure, speed, mobile, security, structured data, canonicals, and image SEO — in plain English, with the reason each item matters and the exact way to check it. Work through it once when you set up your blog, then run the monthly audit routine at the end to keep everything healthy.</p>
+<blockquote>
+<p><strong>Featured snippet answer:</strong> A technical SEO checklist helps bloggers make sure search engines can crawl, index, and display their posts correctly. It covers robots.txt, XML sitemaps, Search Console coverage, site structure, page speed and Core Web Vitals, mobile usability, HTTPS, structured data, canonical tags, duplicate content, and image optimisation, checked on a regular schedule.</p>
+</blockquote>
+<h2 id="key-takeaways">Key Takeaways</h2>
+<ul>
+<li>Technical SEO is the foundation: an unindexed page's quality does not matter.</li>
+<li>Most blogger-level problems fall into eight areas: crawling/indexation, structure, speed, mobile, HTTPS, structured data, canonicals/duplicates, and images.</li>
+<li>Google Search Console is your most important free tool — it tells you directly which pages are indexed, which are not, and why.</li>
+<li>Core Web Vitals measure real loading experience: Largest Contentful Paint, Interaction to Next Paint, and Cumulative Layout Shift.</li>
+<li>You do not need to be a developer — every check here uses free tools and platform settings.</li>
+<li>Technical SEO is maintenance, not a one-time task. A short monthly audit catches problems while they are still small.</li>
+<li>Nothing here guarantees rankings. Technical health removes obstacles so good content has a fair chance to compete.</li>
+</ul>
+
+<h2 id="what-technical-seo-is-and-is-not">What Technical SEO Is (and Is Not)</h2>
+<p>Search engines work in three broad stages. First, <strong>crawling</strong>: automated programs (Google's is called Googlebot) follow links and request pages from your site. Second, <strong>indexing</strong>: Google analyses the pages it crawled and stores them in its index, the giant database search results are drawn from. Third, <strong>ranking</strong>: when someone searches, Google chooses and orders indexed pages using many signals, including content quality, relevance, and links.</p>
+<p>Technical SEO is about the first two stages and the experience of the third. It answers practical questions: Can Googlebot reach every important page? Is anything accidentally telling it to stay away? Does each page load fast enough on a real phone? Is it obvious which version of a page is the "real" one? Does the page explain itself clearly through headings, metadata, and structured data?</p>
+<p>Technical SEO is <strong>not</strong> keyword research, content writing, or link building — those sit on top of it. Content is the product; technical SEO is the road and signage that let customers (and Google) actually reach it.</p>
+<p>One honest warning: no checklist can guarantee rankings, traffic, or income. What technical SEO <em>can</em> do is remove the invisible blockers that silently cap your blog's performance — and for many blogs, those blockers are the whole problem.</p>
+<h2 id="part-1-crawling-and-indexation">Part 1: Crawling and Indexation</h2>
+<p>If you fix nothing else, fix this part. A page that is not in Google's index cannot appear in search results at all. Work through these items in order.</p>
+<h3 id="1-confirm-your-blog-is-allowed-to-be-indexed">✅ 1. Confirm your blog is allowed to be indexed</h3>
+<p><strong>Why it matters:</strong> Every platform has a setting that discourages search engines, meant for sites under construction. Left on after launch, it makes your whole blog invisible to Google. In WordPress it is the "Discourage search engines from indexing this site" checkbox.</p>
+<p><strong>How to check:</strong> In WordPress, Settings → Reading: make sure that box is <strong>unchecked</strong>. On any platform, view your homepage source and look for <code>&lt;meta name="robots" content="noindex"&gt;</code> — it should not be there. A <code>site:yourblog.com</code> search on Google should return your pages.</p>
+<h3 id="2-set-up-google-search-console-and-verify-ownership">✅ 2. Set up Google Search Console and verify ownership</h3>
+<p><strong>Why it matters:</strong> Search Console is Google's free reporting tool for your site: which pages are indexed, which were excluded and why, and any mobile, security, or sitemap problems. Flying without it means guessing.</p>
+<p><strong>How to check:</strong> Add your site as a <strong>Domain property</strong> (covers subdomains and www/non-www) and verify ownership, ideally by the DNS method. Data starts accumulating within days.</p>
+<h3 id="3-submit-an-xml-sitemap">✅ 3. Submit an XML sitemap</h3>
+<p><strong>Why it matters:</strong> A sitemap lists your important URLs in machine-readable form. It does not force indexing, but it helps Googlebot discover new posts faster and understand your structure — especially on new blogs with few links pointing in.</p>
+<p><strong>How to check:</strong> Most platforms generate one at <code>/sitemap.xml</code> or <code>/sitemap_index.xml</code>. Open that address: you should see a structured URL list, not an error. Submit it in Search Console under Indexing → Sitemaps; the status should read "Success."</p>
+<h3 id="4-check-robotstxt-is-not-blocking-important-content">✅ 4. Check robots.txt is not blocking important content</h3>
+<p><strong>Why it matters:</strong> <code>robots.txt</code> tells crawlers which paths they may not fetch. One wrong line — <code>Disallow: /</code> — blocks your entire site, and blocking CSS/JavaScript files stops Google rendering your pages properly.</p>
+<p><strong>How to check:</strong> Visit <code>yourblog.com/robots.txt</code>. For most blogs it should disallow only admin/login areas and point to the sitemap. Never use robots.txt to remove a page from results — a blocked page can still be indexed if linked; use <code>noindex</code> for that.</p>
+<h3 id="5-review-the-pages-coverage-report-monthly">✅ 5. Review the Pages (coverage) report monthly</h3>
+<p><strong>Why it matters:</strong> This is the most valuable screen in Search Console. It splits your URLs into indexed and not-indexed, with reasons — "Crawled — currently not indexed," "Duplicate without user-selected canonical," "Excluded by 'noindex'," server errors, 404s — and each reason points to a different fix.</p>
+<p><strong>How to check:</strong> Open Indexing → Pages. Confirm your important posts are in the indexed count, then scan the exclusions. Some are normal (redirects, archives you chose to noindex); a published post stuck in "Crawled — currently not indexed" for months, or growing 404 and 5xx piles, needs investigation.</p>
+<h3 id="6-use-the-url-inspection-tool-for-problem-posts">✅ 6. Use the URL Inspection tool for problem posts</h3>
+<p><strong>Why it matters:</strong> When a post is missing from search, guessing wastes days. URL Inspection reports that exact page's status: indexed or not, last crawl date, the canonical Google chose, and mobile rendering problems.</p>
+<p><strong>How to check:</strong> Paste the URL into Search Console's inspection bar. If it is not indexed and nothing intentionally blocks it, run "Test Live URL," then "Request Indexing." Use requests sparingly — a nudge, not a ranking button — and fix real causes (duplication, thin content) rather than resubmitting.</p>
+<h3 id="7-find-and-fix-broken-links-and-error-pages">✅ 7. Find and fix broken links and error pages</h3>
+<p><strong>Why it matters:</strong> Links pointing to deleted or mistyped URLs waste crawl attention and frustrate readers. A few 404s are normal; a growing number — especially URLs you link to internally — signals decay.</p>
+<p><strong>How to check:</strong> The Pages report lists "Not found (404)" URLs. If content moved, add a <strong>301 redirect</strong> to the closest live page; if your own posts link there, update them to point at the live URL directly. Run a free broken-link scan over your posts once a quarter.</p>
+<h3 id="8-watch-for-crawl-errors-and-downtime">✅ 8. Watch for crawl errors and downtime</h3>
+<p><strong>Why it matters:</strong> If your host is often down or returning server errors when Googlebot visits, Google crawls less and can drop pages. Crawl Stats shows requests by response type, so error spikes are visible early.</p>
+<p><strong>How to check:</strong> Search Console → Settings → Crawl Stats: most responses should be "OK (200)." Investigate sustained 5xx errors with your host, and use a free uptime monitor to alert you when the blog goes down.</p>
+<h2 id="part-2-site-structure-and-internal-linking">Part 2: Site Structure and Internal Linking</h2>
+<p>Google discovers pages by following links, and judges importance partly by how your site is organised. A clear structure helps crawlers, readers, and rankings at the same time.</p>
+<h3 id="9-keep-important-pages-within-three-clicks-of-the-homepage">✅ 9. Keep important pages within three clicks of the homepage</h3>
+<p><strong>Why it matters:</strong> Pages buried deep — reachable only through long archive chains — get crawled less and receive less internal support. A flat-ish structure (homepage → category → post) keeps everything discoverable.</p>
+<p><strong>How to check:</strong> Click from your homepage to your five most important posts. If any takes more than three or four clicks, add a path: link it from its category page, a popular related post, or a "start here" page.</p>
+<h3 id="10-use-one-clear-category-structure-and-fix-tag-chaos">✅ 10. Use one clear category structure (and fix tag chaos)</h3>
+<p><strong>Why it matters:</strong> Categories are your blog's table of contents; five to ten that match your content pillars create strong, obvious hub pages. Tags are the risk: hundreds of one-use tags generate thin archive pages that dilute the site.</p>
+<p><strong>How to check:</strong> Could a new reader predict which category a post belongs to? Then count tags — if you have more tags than posts, consolidate, and consider noindexing tag archives in your SEO plugin while keeping category archives indexed.</p>
+<h3 id="11-build-descriptive-stable-urls">✅ 11. Build descriptive, stable URLs</h3>
+<p><strong>Why it matters:</strong> <code>/technical-seo-checklist/</code> tells readers and Google what a page is before it loads. Date-stuffed or auto-generated URLs communicate nothing, and changing URLs later forces redirects and loses link history.</p>
+<p><strong>How to check:</strong> Set permalinks once (post name only suits most blogs) and leave them alone. Edit each post's slug to a short keyword-relevant form — lowercase, hyphens, no dates. If a live URL must change, always add a 301 redirect.</p>
+<h3 id="12-link-internally-with-intent">✅ 12. Link internally with intent</h3>
+<p><strong>Why it matters:</strong> Internal links pass context and importance between posts, help Google find new content fast, and keep readers reading. A new post with no incoming internal links starts as an orphan; a strong old post that never links out wastes its strength.</p>
+<p><strong>How to check:</strong> After publishing: link from the new post to two or three relevant older posts, then go back and link forward from two or three older posts to the new one, using descriptive anchor text (not "click here"). Quarterly, find posts with no incoming links and rescue the worthwhile ones.</p>
+<h3 id="13-fix-orphan-pages-and-keyword-cannibalisation">✅ 13. Fix orphan pages and keyword cannibalisation</h3>
+<p><strong>Why it matters:</strong> Orphans get barely crawled. Cannibalisation — several posts targeting the same query — makes your own pages compete, so none ranks as well as one strong page would.</p>
+<p><strong>How to check:</strong> In Search Console's Performance report, filter by query and look for multiple weak URLs splitting impressions for one topic. Genuinely overlapping posts: merge into the stronger URL and redirect the weaker. Different intents (beginner guide vs. advanced tutorial): sharpen titles and internal links so the distinction is unmistakable.</p>
+<h3 id="14-add-breadcrumbs">✅ 14. Add breadcrumbs</h3>
+<p><strong>Why it matters:</strong> Breadcrumbs (Home → Category → Post) show readers and crawlers where a page sits, and Google can display the trail in results instead of a raw URL, making listings clearer and more clickable.</p>
+<p><strong>How to check:</strong> Your theme or SEO plugin may add them automatically — visit a post and look near the title. Confirm BreadcrumbList structured data too (Part 5) using the Rich Results Test.</p>
+<h2 id="part-3-page-speed-and-core-web-vitals">Part 3: Page Speed and Core Web Vitals</h2>
+<p>Speed is both a ranking input and a retention issue: slow pages lose readers before content gets a chance. Google measures real-world experience through <strong>Core Web Vitals</strong>:</p>
+<ul>
+<li><strong>LCP (Largest Contentful Paint)</strong> — time until the main content (usually hero image or headline) appears. Aim for <strong>2.5 seconds or less</strong>.</li>
+<li><strong>INP (Interaction to Next Paint)</strong> — how quickly the page responds to a tap or click. Aim for <strong>200 milliseconds or less</strong>.</li>
+<li><strong>CLS (Cumulative Layout Shift)</strong> — how much the layout jumps while loading. Aim for <strong>0.1 or less</strong>.</li>
+</ul>
+<h3 id="15-measure-with-pagespeed-insights-and-search-console">✅ 15. Measure with PageSpeed Insights and Search Console</h3>
+<p><strong>Why it matters:</strong> Guessing about speed wastes effort. PageSpeed Insights gives lab data and specific diagnostics per URL; Search Console's Core Web Vitals report shows failing page groups across the whole site.</p>
+<p><strong>How to check:</strong> Run your homepage and two typical posts through PageSpeed Insights, mobile first — most traffic, and Google's indexing, are mobile-first. Then check Search Console's CWV report for "Poor" and "Need improvement" URLs.</p>
+<h3 id="16-compress-and-resize-images-before-uploading">✅ 16. Compress and resize images before uploading</h3>
+<p><strong>Why it matters:</strong> Oversized images are the number-one cause of slow blogs. Uploading a 4000-pixel, 3 MB photo that displays at 800 pixels forces every visitor to download data they never see — and destroys LCP when that image is the hero.</p>
+<p><strong>How to check:</strong> Resize to the largest size your layout shows (often 1200px wide or less in-content), compress with a free tool, and prefer WebP or AVIF where supported. Re-run PageSpeed Insights and confirm the image warnings shrink.</p>
+<h3 id="17-enable-caching-and-use-a-decent-host">✅ 17. Enable caching and use a decent host</h3>
+<p><strong>Why it matters:</strong> Caching serves ready-made page copies instead of rebuilding each one per visitor, cutting load times sharply. And no plugin fully rescues chronically overloaded hosting — server response time (TTFB) is the floor everything builds on.</p>
+<p><strong>How to check:</strong> Turn on your platform/host caching and test logged-out in a private window. If PageSpeed still shows poor server response despite caching, that is a hosting conversation, not a plugin conversation.</p>
+<h3 id="18-cut-plugin-script-and-font-bloat">✅ 18. Cut plugin, script, and font bloat</h3>
+<p><strong>Why it matters:</strong> Every plugin, tracker, ad script, chat widget, and web font adds weight and can hurt INP and CLS. Blogs accumulate them for years — each is a small tax on every pageview.</p>
+<p><strong>How to check:</strong> Inventory plugins and scripts quarterly; delete anything unused. Keep web fonts to one or two families and only the weights you use, and defer non-essential scripts where possible. Re-test after each removal.</p>
+<h3 id="19-stop-layout-shift-before-it-starts">✅ 19. Stop layout shift before it starts</h3>
+<p><strong>Why it matters:</strong> CLS strikes when images, ads, or embeds load without reserved space and content jumps — readers lose their place and tap the wrong thing. It is usually the easiest vital to fix.</p>
+<p><strong>How to check:</strong> Images and embeds should carry width and height dimensions (modern themes add these automatically). Avoid banners that push content down after load. PageSpeed's "Avoid large layout shifts" diagnostic names the exact moving elements — fix those first.</p>
+<h3 id="20-test-on-a-real-mid-range-phone">✅ 20. Test on a real mid-range phone</h3>
+<p><strong>Why it matters:</strong> Your laptop on fast Wi-Fi is the best case, not the typical one. Most readers arrive on mid-range phones over mobile networks, where a page that feels instant to you can feel broken.</p>
+<p><strong>How to check:</strong> Open your newest post on a phone with Wi-Fi off and time how long before you can comfortably read and tap. If it feels sluggish to you, fix items 16–18 before publishing more content on top of the problem.</p>
+<h2 id="part-4-mobile-usability-and-https">Part 4: Mobile Usability and HTTPS</h2>
+<h3 id="21-confirm-your-theme-is-genuinely-responsive">✅ 21. Confirm your theme is genuinely responsive</h3>
+<p><strong>Why it matters:</strong> Google indexes the mobile version first (mobile-first indexing), so the mobile experience <em>is</em> your site for indexing purposes. A theme that merely shrinks the desktop layout — tiny text, squeezed columns, packed tap targets — fails readers and can trigger usability warnings.</p>
+<p><strong>How to check:</strong> On your phone, work through a full post: text should be readable without pinch-zooming, buttons and links should be easy to tap without hitting neighbours, tables and images should fit the screen without sideways scrolling, and nothing important should be hidden or cut off. Search Console's Pages report also flags pages excluded for mobile rendering problems.</p>
+<h3 id="22-secure-the-whole-site-with-https">✅ 22. Secure the whole site with HTTPS</h3>
+<p><strong>Why it matters:</strong> HTTPS encrypts the connection between reader and site. Browsers label non-HTTPS pages "Not secure," which erodes trust instantly, and HTTPS is a long-standing Google ranking signal. In 2026 there is no good reason for a blog to run on plain HTTP.</p>
+<p><strong>How to check:</strong> Your address bar should show the padlock on every page. Most hosts offer free certificates (for example via Let's Encrypt) with one-click setup and auto-renewal. After enabling HTTPS, make sure the HTTP version <strong>redirects</strong> to HTTPS everywhere, update your site address in Search Console if it changed, and check a few old posts for mixed-content warnings — old images or scripts still loading over HTTP.</p>
+<h3 id="23-check-for-intrusive-popups-on-mobile">✅ 23. Check for intrusive popups on mobile</h3>
+<p><strong>Why it matters:</strong> Full-screen popups that slam mobile readers before they see any content are both hostile and a known Google demotion risk for mobile search. Newsletter forms are fine — timing and size are the issue.</p>
+<p><strong>How to check:</strong> Visit your blog on a phone in a private window (so you see the new-visitor experience). If a popup covers the whole screen immediately on arrival, change it to a delayed, scroll-triggered, or smaller embedded form. Your email list will survive; your mobile rankings and reader goodwill are worth more.</p>
+<h2 id="part-5-structured-data">Part 5: Structured Data</h2>
+<p>Structured data (Schema.org markup, usually delivered as JSON-LD) explains your page to search engines precisely: "this is an article, by this author, published on this date, in this breadcrumb trail." It does not directly boost rankings, but it makes pages eligible for richer search displays and removes ambiguity.</p>
+<h3 id="24-add-article-or-blogposting-schema-to-posts">✅ 24. Add Article (or BlogPosting) schema to posts</h3>
+<p><strong>Why it matters:</strong> Article schema confirms headline, author, publication and update dates, and featured image, helping Google understand and correctly date the page and consider it for article features.</p>
+<p><strong>How to check:</strong> Most SEO plugins add it automatically. Validate a post in Google's <strong>Rich Results Test</strong>: an "Article" item should be detected without errors, and the named author should be a real, consistent person or brand — not "admin."</p>
+<h3 id="25-add-breadcrumblist-schema">✅ 25. Add BreadcrumbList schema</h3>
+<p><strong>Why it matters:</strong> As in item 14, breadcrumb schema lets Google display your Home → Category → Post path in results, reinforcing structure signals with tidier listings.</p>
+<p><strong>How to check:</strong> The Rich Results Test should detect a "Breadcrumbs" item on posts. If the visual trail exists but schema is missing (or vice versa), fix it in your SEO plugin settings, not by pasting code.</p>
+<h3 id="26-use-faq-and-how-to-schema-only-when-the-content-genuinely-matches">✅ 26. Use FAQ and how-to schema only when the content genuinely matches</h3>
+<p><strong>Why it matters:</strong> Schema must mirror visible content. Marking up questions that don't exist on the page, or review stars where there are no reviews, violates Google's structured data policies and can earn a manual penalty removing rich results site-wide.</p>
+<p><strong>How to check:</strong> For every schema type, ask: "Can a reader see exactly this on the page?" If yes, keep and validate it. If not, remove it. Never add rating schema without real, visible reviews collected legitimately.</p>
+<h3 id="27-keep-author-and-organisation-identity-consistent">✅ 27. Keep author and organisation identity consistent</h3>
+<p><strong>Why it matters:</strong> Schema works best with one coherent identity — same author name and bio, same logo, same official profiles (via <code>sameAs</code>, which most plugins generate). That consistency supports the E-E-A-T signals Google uses to judge content quality, especially on advice topics.</p>
+<p><strong>How to check:</strong> Your About and author pages should describe a real person or team with genuine credentials and a contact route, and your SEO plugin's person/organisation settings should use the same name and logo everywhere.</p>
+<h2 id="part-6-canonicals-and-duplicate-content">Part 6: Canonicals and Duplicate Content</h2>
+<p>Duplicate content for bloggers rarely means copying someone else. It usually means <em>your own site</em> presenting the same content at several URLs: www vs. non-www, HTTP and HTTPS copies, feed and print parameters, archives repeating full posts, or near-identical posts written a year apart.</p>
+<h3 id="28-set-one-preferred-version-of-your-domain">✅ 28. Set one preferred version of your domain</h3>
+<p><strong>Why it matters:</strong> <code>yourblog.com</code>, <code>www.yourblog.com</code>, and their HTTP/HTTPS variants are technically different sites to a crawler. If all serve your content without redirecting to one version, you split your signals four ways.</p>
+<p><strong>How to check:</strong> Type each variant into a browser. Three should redirect to your chosen one (for most blogs: HTTPS, with or without www — pick and be consistent). Confirm that version is the one verified in Search Console and used in your sitemap.</p>
+<h3 id="29-understand-and-check-your-canonical-tags">✅ 29. Understand and check your canonical tags</h3>
+<p><strong>Why it matters:</strong> A canonical tag tells Google which URL is the main version among similar pages. Every page should have one, and normal posts should point to themselves. Wrong canonicals — say, every post canonicalising to the homepage after a plugin bug — quietly remove pages from the index.</p>
+<p><strong>How to check:</strong> View a post's source and find the canonical: it should be that post's own URL, on your preferred domain, over HTTPS. In URL Inspection, compare "User-declared" vs. "Google-selected" canonical — if Google persistently picks a different one, it sees duplication; fix that, not the tag.</p>
+<h3 id="30-control-thin-archive-and-parameter-pages">✅ 30. Control thin archive and parameter pages</h3>
+<p><strong>Why it matters:</strong> Date archives, internal search results, feed URLs, and a single-author blog's author archive are near-empty duplicates of other pages. Individually harmless, together they waste crawl attention and bloat your index with pages that can never rank.</p>
+<p><strong>How to check:</strong> Keep category archives; consider noindexing tags, date archives, internal search results, and author archives on single-author blogs — most SEO plugins have toggles for exactly this. Check your sitemap contains only pages you genuinely want indexed.</p>
+<h3 id="31-handle-syndicated-and-republished-content-honestly">✅ 31. Handle syndicated and republished content honestly</h3>
+<p><strong>Why it matters:</strong> Republishing a post on another platform creates cross-site duplicates. Without care, the copy can outrank your original — or Google picks one version and ignores yours.</p>
+<p><strong>How to check:</strong> Publish the original on your blog first. When you syndicate, ask the other site for a canonical back to your original, or at minimum a clear link and attribution. One canonical home is always the goal.</p>
+<h2 id="part-7-image-seo">Part 7: Image SEO</h2>
+<p>Images are content, a discovery surface (Google Images is a real traffic source), and — per item 16 — the biggest speed risk on most blogs. They deserve their own checklist.</p>
+<h3 id="32-write-descriptive-file-names-before-uploading">✅ 32. Write descriptive file names before uploading</h3>
+<p><strong>Why it matters:</strong> <code>technical-seo-checklist.png</code> tells Google what an image shows; <code>IMG_4021.png</code> tells it nothing. File names are a small but real relevance signal, costing ten seconds at upload — or hours of renaming later.</p>
+<p><strong>How to check:</strong> Build the habit: lowercase words, hyphens, describing the actual content. For old posts, don't rename files unless you also update every reference — a broken image is worse than a bland name.</p>
+<h3 id="33-write-honest-useful-alt-text">✅ 33. Write honest, useful alt text</h3>
+<p><strong>Why it matters:</strong> Alt text describes images to screen readers and search engines. Good alt text is a short, accurate description of what the image shows and why it is there — not a keyword-stuffing slot; the same phrase across forty images reads as spam.</p>
+<p><strong>How to check:</strong> Fill the alt field at upload ("Screenshot of Search Console Pages report showing indexed URLs"). Leave alt empty for purely decorative images. Audit the media library starting with featured images and top posts.</p>
+<h3 id="34-set-featured-images-consistently-and-check-open-graph-previews">✅ 34. Set featured images consistently and check Open Graph previews</h3>
+<p><strong>Why it matters:</strong> The featured image becomes the thumbnail everywhere your post is shared — social platforms and messaging apps pull it via Open Graph tags. Missing or inconsistent featured images make every share look unfinished.</p>
+<p><strong>How to check:</strong> Every post gets a featured image in your standard dimensions. After publishing, run the URL through a free social-preview checker and confirm the right image, title, and description appear — these come from your SEO plugin's social settings and the post's meta description.</p>
+<h3 id="35-lazy-load-below-the-fold-images-but-not-your-hero">✅ 35. Lazy-load below-the-fold images — but not your hero</h3>
+<p><strong>Why it matters:</strong> Lazy loading delays off-screen images until readers scroll near them, cutting initial page weight. But lazy-loading the hero image — often your LCP element — delays the very thing Google times. Modern platforms usually handle this distinction; older themes and plugins sometimes lazy-load everything.</p>
+<p><strong>How to check:</strong> If PageSpeed shows poor LCP and flags the hero image or fetch priority, exclude the featured/hero image from lazy loading and add <code>fetchpriority="high"</code> if your platform supports it.</p>
+<h2 id="the-complete-checklist-table">The Complete Checklist Table</h2>
+<p>Use this as your printable summary. Status meanings: <strong>Do now</strong> = check at setup and after any theme/plugin change; <strong>Monthly</strong> = part of the audit routine in the next section.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Check</th>
+<th>Why it matters</th>
+<th>How to check</th>
+<th>When</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Indexing allowed</td>
+<td>A blocked site is invisible</td>
+<td>Settings + source check for <code>noindex</code></td>
+<td>Setup</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Search Console verified</td>
+<td>Direct data from Google</td>
+<td>Property active in GSC</td>
+<td>Setup</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Sitemap submitted</td>
+<td>Faster discovery</td>
+<td><code>/sitemap.xml</code> loads; GSC "Success"</td>
+<td>Setup</td>
+</tr>
+<tr>
+<td>4</td>
+<td>robots.txt sane</td>
+<td>One bad line blocks all</td>
+<td>Visit <code>/robots.txt</code></td>
+<td>Setup</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Pages report reviewed</td>
+<td>Shows index status + reasons</td>
+<td>GSC → Pages</td>
+<td>Monthly</td>
+</tr>
+<tr>
+<td>6</td>
+<td>URL Inspection</td>
+<td>Diagnoses single pages</td>
+<td>GSC inspection tool</td>
+<td>As needed</td>
+</tr>
+<tr>
+<td>7</td>
+<td>404s fixed</td>
+<td>Dead ends waste trust</td>
+<td>GSC 404 list + link scan</td>
+<td>Monthly</td>
+</tr>
+<tr>
+<td>8</td>
+<td>No server errors</td>
+<td>Downtime drops pages</td>
+<td>GSC Crawl Stats</td>
+<td>Monthly</td>
+</tr>
+<tr>
+<td>9</td>
+<td>≤3 clicks to key posts</td>
+<td>Deep pages get neglected</td>
+<td>Click-test from homepage</td>
+<td>Quarterly</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Categories tidy, tags controlled</td>
+<td>Avoids thin archives</td>
+<td>Category/tag audit</td>
+<td>Quarterly</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Clean, stable URLs</td>
+<td>Relevance + history</td>
+<td>Permalink settings</td>
+<td>Setup</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Internal links both ways</td>
+<td>Discovery + importance</td>
+<td>Publish routine; orphan scan</td>
+<td>Weekly</td>
+</tr>
+<tr>
+<td>13</td>
+<td>No cannibalisation</td>
+<td>Posts shouldn't compete</td>
+<td>GSC Performance by query</td>
+<td>Quarterly</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Breadcrumbs visible</td>
+<td>Navigation + rich listings</td>
+<td>Post page + Rich Results Test</td>
+<td>Setup</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Core Web Vitals measured</td>
+<td>Speed is a ranking input</td>
+<td>PageSpeed Insights; GSC</td>
+<td>Monthly</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Images resized/compressed</td>
+<td>Biggest speed win</td>
+<td>Pre-upload routine</td>
+<td>Every post</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Caching on, host adequate</td>
+<td>Server time floors speed</td>
+<td>Cache test; TTFB</td>
+<td>Setup</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Plugin/script bloat cut</td>
+<td>Every script taxes views</td>
+<td>Plugin inventory</td>
+<td>Quarterly</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Layout shift fixed</td>
+<td>Readers hate jumping pages</td>
+<td>PSI shift diagnostic</td>
+<td>Monthly</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Real-phone test</td>
+<td>Your laptop is best case</td>
+<td>Phone on mobile data</td>
+<td>Monthly</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Theme truly responsive</td>
+<td>Mobile-first indexing</td>
+<td>Phone read-through</td>
+<td>Setup</td>
+</tr>
+<tr>
+<td>22</td>
+<td>HTTPS everywhere</td>
+<td>Trust + ranking signal</td>
+<td>Padlock; variant redirects</td>
+<td>Setup</td>
+</tr>
+<tr>
+<td>23</td>
+<td>No intrusive popups</td>
+<td>Demotion risk</td>
+<td>Private-window phone visit</td>
+<td>Quarterly</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Article schema</td>
+<td>Correct dates/authors</td>
+<td>Rich Results Test</td>
+<td>Setup</td>
+</tr>
+<tr>
+<td>25</td>
+<td>BreadcrumbList schema</td>
+<td>Path shown in results</td>
+<td>Rich Results Test</td>
+<td>Setup</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Schema matches content</td>
+<td>Violations risk penalties</td>
+<td>Honesty review</td>
+<td>Quarterly</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Consistent identity</td>
+<td>E-E-A-T support</td>
+<td>About page; plugin settings</td>
+<td>Setup</td>
+</tr>
+<tr>
+<td>28</td>
+<td>One domain version</td>
+<td>Prevents signal splitting</td>
+<td>Test all variants</td>
+<td>Setup</td>
+</tr>
+<tr>
+<td>29</td>
+<td>Canonicals self-referencing</td>
+<td>Wrong ones deindex posts</td>
+<td>Source; URL Inspection</td>
+<td>Monthly</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Thin archives controlled</td>
+<td>Index quality</td>
+<td>Sitemap/noindex review</td>
+<td>Quarterly</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Syndication canonicalised</td>
+<td>Copies shouldn't outrank you</td>
+<td>Partner canonical check</td>
+<td>As needed</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Descriptive image names</td>
+<td>Free relevance signal</td>
+<td>Upload habit</td>
+<td>Every post</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Honest alt text</td>
+<td>Accessibility + image search</td>
+<td>Media library audit</td>
+<td>Monthly</td>
+</tr>
+<tr>
+<td>34</td>
+<td>Featured image + OG preview</td>
+<td>Shares look professional</td>
+<td>Preview check per post</td>
+<td>Every post</td>
+</tr>
+<tr>
+<td>35</td>
+<td>Hero not lazy-loaded</td>
+<td>Protects LCP</td>
+<td>PSI LCP diagnostics</td>
+<td>Setup</td>
+</tr>
+</tbody>
+</table>
+<h2 id="your-monthly-technical-seo-audit-routine">Your Monthly Technical SEO Audit Routine</h2>
+<p>Checklists fail when treated as one-time events. Sites drift: a plugin update changes a setting, a theme update alters schema, an old image gets deleted. This 45-minute monthly routine catches drift while it is cheap to fix. Pair it with the publishing discipline in our guide on how to start a tech blog that ranks on Google and the setup steps in how to build a website with AI, and your technical base stays solid without daily effort.</p>
+<p><strong>Step 1 — Indexation (10 minutes).</strong> Open the Pages report. Compare indexed totals with last month and scan exclusions for anything new or growing: server errors, unexpected noindex, "Google chose different canonical." Inspect any important unindexed post individually.</p>
+<p><strong>Step 2 — Performance and errors (10 minutes).</strong> Check Core Web Vitals for newly failing URL groups. Run PageSpeed Insights on your homepage and newest post. Check Crawl Stats for server-error spikes and your uptime monitor for downtime you missed.</p>
+<p><strong>Step 3 — Links and content health (10 minutes).</strong> Work the 404 list: redirect or fix entries that have internal links or traffic. Run a broken-link scan over your top twenty posts. Then add internal links from your three best older posts to your newest relevant content — the highest-value ten minutes in this routine.</p>
+<p><strong>Step 4 — On-page spot-checks (10 minutes).</strong> Open two or three recent posts and verify: self-referencing canonical, the meta title and description you intended, correct featured image and social preview, one H1 only, alt text on images. Spot-checks catch plugin misbehaviour faster than any report.</p>
+<p><strong>Step 5 — Log and schedule (5 minutes).</strong> Date and record what you found and fixed in a running document. Patterns only appear across months — three months of worsening LCP tells a story one month cannot. After a fix affecting many pages, request re-crawling of key URLs and watch the relevant report over the following days.</p>
+<p><strong>Free tools used:</strong> Google Search Console, PageSpeed Insights, the Rich Results Test, your platform's settings, and a free broken-link checker. No paid SEO suite is required to keep a blog technically healthy. The writing tools in our AI Tools Hub can speed up audit paperwork, but the checks themselves are these free, official ones.</p>
+<h2 id="common-technical-seo-mistakes-bloggers-make">Common Technical SEO Mistakes Bloggers Make</h2>
+<p><strong>Leaving "discourage search engines" on after launch.</strong> The most catastrophic mistake is the simplest, and it has ended more blogs than any algorithm update. Check item 1 today, even if you are sure — it takes thirty seconds.</p>
+<p><strong>Installing three SEO plugins "to be safe."</strong> Overlapping plugins fight: duplicate meta tags, two sitemaps, conflicting canonicals and schema. Pick one reputable plugin, learn its settings, remove the rest.</p>
+<p><strong>Changing permalinks on an established blog.</strong> Rewriting every URL at once orphans your links and search history. If a change is truly necessary, build a redirect map for every old URL first — or leave a working structure alone.</p>
+<p><strong>Treating "Crawled — currently not indexed" as a constant emergency.</strong> Sometimes it signals thin or duplicate content; sometimes Google is simply prioritising. Improve and internally link genuinely weak important pages, and stop resubmitting URLs Google has already seen and set aside.</p>
+<p><strong>Chasing a perfect 100 PageSpeed score.</strong> The score is a diagnostic, not the goal — passing real-user Core Web Vitals on mobile is. Obsessing over the last lab points (often caused by ads or analytics you run deliberately) burns time your content needs.</p>
+<p><strong>Keyword-stuffing alt text and file names.</strong> Alt text written for robots instead of blind readers fails both. Describe images honestly; relevance follows.</p>
+<p><strong>Adding schema you cannot see on the page.</strong> Review stars without reviews, FAQs that don't exist, how-to markup on opinion pieces — the fastest route to losing rich results altogether. Schema describes content; it never invents it.</p>
+<p><strong>Ignoring the site for months, then panic-auditing.</strong> Technical health is hygiene. The monthly routine exists so no audit becomes an overwhelming archaeology project.</p>
+<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+<h3 id="how-often-should-i-run-a-technical-seo-audit-on-my-blog">How often should I run a technical SEO audit on my blog?</h3>
+<p>A light monthly audit — the 45-minute routine in this guide — suits most blogs. Run a deeper review after any theme change, platform migration, or major plugin swap. New blogs should check indexation weekly for the first two months, when crawling problems are common and cheap to fix.</p>
+<h3 id="what-is-the-difference-between-crawling-and-indexing">What is the difference between crawling and indexing?</h3>
+<p>Crawling is Google visiting and downloading your page. Indexing is Google analysing that page and storing it in the database that search results come from. A page can be crawled but not indexed — Google visited, judged it duplicate, thin, or low-priority, and left it out. Only indexed pages can appear in search results, which is why this checklist starts with indexation.</p>
+<h3 id="does-technical-seo-guarantee-higher-rankings">Does technical SEO guarantee higher rankings?</h3>
+<p>No — be suspicious of anyone who says otherwise. Technical SEO removes obstacles so pages <em>can</em> be found, understood, and displayed well. Rankings depend heavily on content quality, relevance, and authority. Technical health is eligibility, not victory: it gives good content its fair chance but cannot rescue weak content.</p>
+<h3 id="which-core-web-vital-matters-most-for-a-typical-blog">Which Core Web Vital matters most for a typical blog?</h3>
+<p>For most blogs, LCP — because the largest element is usually the featured image or headline, and image weight is the most common blogger-controlled problem. Fix image sizing and compression first (item 16), keep the hero image out of lazy loading (item 35), and LCP typically improves more than from any other single change. After that, address CLS, which usually comes from images and embeds loading without reserved dimensions.</p>
+<h3 id="should-i-noindex-my-tag-and-category-pages">Should I noindex my tag and category pages?</h3>
+<p>Categories: almost always keep them indexed — they are genuine hub pages that collect related posts and can rank for broad topics. Tags: it depends on your discipline. If tags are few, meaningful, and each collects several posts, they can stay. If you have hundreds of one-post tags, noindexing tag archives is usually the cleaner choice. Whatever you decide, decide once, apply it consistently, and confirm your sitemap matches the decision.</p>
+<h3 id="i-found-duplicate-google-chose-different-canonical-than-user-what-do-i-do">I found "Duplicate, Google chose different canonical than user" — what do I do?</h3>
+<p>Google is saying two or more of your pages look substantially the same, and it picked a different representative than you did. First, check whether the pages genuinely are near-duplicates: if so, merge them and redirect. If they are truly different, strengthen what distinguishes them — unique content, titles, and internal links pointing to each with descriptive anchors — and make sure your sitemap lists your preferred version. Do not just resubmit; fix the underlying similarity.</p>
+<h3 id="can-i-do-technical-seo-without-hiring-a-developer">Can I do technical SEO without hiring a developer?</h3>
+<p>Yes. Every item here is achievable through platform settings, one good SEO plugin, theme options, and Google's free tools. You may want developer help for a migration, a heavily customised theme, or persistent server-level speed problems — but routine technical health is within a blogger's own control.</p>
+<h2 id="sources-and-verification">Sources and Verification</h2>
+<p>This guide is based on Google's official documentation for site owners. For the authoritative, always-current version of any rule mentioned here, consult <strong>Google Search Central</strong> (developers.google.com/search), in particular its documentation on how Google Search works, the robots.txt and sitemaps guides, the Core Web Vitals and Page Experience documentation, the structured data guidelines and policies, and the Search Console help centre's Pages and performance reporting guides. Tool behaviour and thresholds can change; where this article and Google's current documentation differ, Google's documentation wins. Nothing in this guide is a ranking guarantee — it is a maintenance framework, and results depend on your content, niche, and competition.</p>
+<h2 id="final-thoughts">Final Thoughts</h2>
+<p>Technical SEO has an intimidating reputation, but for a blogger it is a short list of habits: keep the doors open for crawlers, keep the structure obvious, keep pages fast and mobile-friendly, describe content honestly with metadata and schema, and spend forty-five minutes a month checking nothing has quietly broken. Do that, and your words compete on their merits — all any blogger can fairly ask. Work through the checklist once, bookmark the routine, and get back to writing.</p>
+<hr />
+<p><em>Written for TechForward readers building blogs that search engines can actually reach. Explore the related guides: How to Start a Tech Blog That Ranks on Google and How to Build a Website With AI, or try the free tools in our AI Tools Hub.</em></p>
+<div class="authorBox"><strong>About the author</strong><br>This guide was written and fact-checked by the <strong>TechForward Editorial Team</strong> against the sources listed in the article. Spot an error? Tell us via the <a href="../../index.html#/contact">Contact page</a> and we will fix it openly.</div>
+<h2>Keep reading</h2>
+<p>&#8594; <a href="build-website-with-ai.html">How to Build a Website With AI: Step-by-Step for Beginners</a></p><p>&#8594; <a href="best-ai-coding-assistants.html">Best AI Coding Assistants: Copilot, Cursor and Alternatives</a></p><p>&#8594; <a href="learn-to-code-in-the-ai-era.html">Learn to Code in the AI Era: A Realistic Roadmap</a></p>
+<div class="pn"><a href="how-to-start-a-tech-blog.html">&#8592; Previous article</a><a href="cybersecurity-basics-2026.html">Next article &#8594;</a><a href="../../index.html#/category/coding-web">More in Coding & Web</a></div>
+</main>
+<footer><div class="in"><a href="../../index.html#/about">About</a><a href="../../index.html#/privacy">Privacy</a><a href="../../index.html#/terms">Terms</a><a href="../../index.html#/contact">Contact</a><p>&copy; 2026 TechForward — in-depth tech guides for readers in the USA, UK, Canada and Australia.</p></div></footer>
+<div class="consentBar" id="consentBar"><p><strong>Cookies on TechForward:</strong> this site sets no tracking cookies of its own. When advertising is shown, Google and other third-party vendors use cookies to serve and measure ads, and you can opt out of personalised ads at any time. Details are in our <a href="../../index.html#/privacy">Privacy Policy</a>.</p><button type="button" id="consentOk">Got it</button></div>
+
+<script>
+(function(){var links=document.querySelectorAll("#tocSide a");var heads=[];for(var i=0;i<links.length;i++){var el=document.getElementById(links[i].getAttribute("href").slice(1));if(el)heads.push([links[i],el])}
+function upd(){var cur=null;for(var i=0;i<heads.length;i++){if(heads[i][1].getBoundingClientRect().top<=140)cur=heads[i][0]}for(var j=0;j<heads.length;j++){heads[j][0].classList.toggle("act",heads[j][0]===cur)}}
+if(heads.length){window.addEventListener("scroll",upd,{passive:true});upd()}
+var cb=document.getElementById("consentBar");if(cb){document.getElementById("consentOk").onclick=function(){cb.style.display="none"}}
+})();
+</script>
+</body>
+</html>
